@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "name": "GlobalInputActions",
+    "name": "Player_Input",
     "maps": [
         {
             "name": "Global",
