@@ -12,7 +12,6 @@ public class PlayerInput : MonoBehaviour
     }
         
 
-
     public void Jump()
     {
         Debug.Log("Jump!");
