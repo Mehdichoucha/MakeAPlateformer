@@ -22,7 +22,7 @@
                     "id": "93458ea7-9db6-44b9-a852-5b08f1899c0f",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "initialStateCheck": false,
                     "priority": 0
                 },
